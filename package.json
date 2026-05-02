@@ -1,0 +1,17 @@
+{
+  "name": "nodejs-practical",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node file.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.6.1",
+    "shortid": "^2.2.17"
+  }
+}
